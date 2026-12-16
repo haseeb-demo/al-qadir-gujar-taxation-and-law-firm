@@ -1,0 +1,106 @@
+{
+  "longitude": 74.2681496,
+  "input_id": "d3695c9f-ffe0-435f-a873-a1061fb7f38e",
+  "link": "https://www.google.com/maps/place/Al+QADIR+GUJAR+Taxation+and+Law+firm/data=!4m7!3m6!1s0x391903341c765e83:0xe1709b72740d00cb!8m2!3d31.4967556!4d74.2681496!16s%2Fg%2F11zk15y32z!19sChIJg152HDQDGTkRywANdHKbcOE?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16244654771800965323",
+  "title": "Al QADIR GUJAR Taxation and Law firm",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Office 4, Al QADIR GUJAR Taxation and Law firm, Saif Market, Wahdat Rd, near Amir and Gillion Pharmacy, Mandi Stop Waris Colony, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–12:30 PM",
+      "3 PM–12 AM"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "11 AM–12 AM"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 326 0046295",
+  "plus_code": "F7W9+P7 Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.4967556,
+  "longtitude": 74.2681496,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLerFWWAJKr7xgDYW4_HfDrQJwiSMG7aXYnF2GZp_DbufOMdisyaLFkh4AP8aNGyWiz9diB9waHhz3ilH0DwuH5mqRr4fyIZIdPjq0vFGd2EJWcfENGOXNTcoQfTDUP1txngVZZPqYZpBHHn=w534-h240-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x391903341c765e83:0xe1709b72740d00cb",
+  "street_view_url": "",
+  "place_id": "ChIJg152HDQDGTkRywANdHKbcOE",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "116367828639970508786",
+    "name": "Al QADIR GUJAR Taxation and Law firm (Owner)",
+    "link": "https://www.google.com/maps/contrib/116367828639970508786"
+  },
+  "complete_address": {
+    "borough": "Mandi Stop Waris Colony",
+    "street": "Office 4, Saif Market, Wahdat Rd, near Amir and Gillion Pharmacy",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Qasim Gujar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK4FPKyWqkYYjX85D2skQntEj_JUXARmBxkb4oXT0iU90vR_w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Best Lawyers team in the town and Fastest Taxation Service.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pZM1RsQldhbW93ZVRSSVpHMDNhVVpOY0hZME4yYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106110601544532960889/reviews?hl=en-US",
+      "posted_at_unix_micros": 1763325926240888,
+      "updated_at_unix_micros": 1763325926240888,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Best Lawyers team in the town and Fastest Taxation Service.",
+      "text_translated": "",
+      "published_at": "2025-11-16T20:45:26.240888Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
